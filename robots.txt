@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /family/google%20sites/
+
+Sitemap: https://www.dvorzhik.ru/sitemap.xml
